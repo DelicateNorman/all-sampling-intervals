@@ -1,0 +1,5 @@
+Bridge ratio upper [0.97758256715578 +/- 1.94e-15]
+Large spacing bound [1.565987125 +/- 1.33e-11]
+65 verified strips, largest cap 2288633 millionths
+Four altered certificates rejected
+Cross checks 65 largest envelope 2.2886315, largest shifted integral 2.2741469

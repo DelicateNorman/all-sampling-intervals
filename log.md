@@ -1,0 +1,9 @@
+# Development record
+
+29 December 2026 UTC. OpenAI Codex (gpt-6.3-astra high) with parallel checks. This note continues the fixed-spacing and boundary-identity work cited in the proof.
+
+* In the dilation calculation we tested a bound using the known continuous function U. An early numerical test omitted the change of endpoint separation under scaling. The corrected exploration includes that derivative. In (6) the same term is accounted for by differentiating both endpoints of the scaled integral. The short-spacing estimate obtained by just replacing the unknown function in the negative part was inconclusive.
+* We compared the time derivative of the transfer kernel with the heat semigroup, integrated a common translation under the Laplace mixture and bounded the normalized Jensen gap at its two endpoints. A separate calculation checked the conditional density, the covariance maximization and one-sided sums at the two candidate cutoffs 1.75 and 1.8. We used the first.
+* Numerical strip tests with a fixed threshold of 2.3 helped choose the subdivisions. Replacing U(m-r)U(m+r) everywhere by U(m) squared lost too much in the first strips. We retained the two evaluations and used log concavity only on the tails.
+* For the rigorous bound we integrated the product of five bilinear majorants. The strip file was assembled by rounding the upper bounds up and adding one millionth, then verified independently of their generation. A separate implementation also recomputed the envelope with a different rule and checked the integral after shifting the zero of the positive part. Spot checks and floating point outputs are excluded from the proof.
+* The theorem uses the previously proved limit at each fixed spacing. Its scope is restricted to that limit. The technical extracts are selected records of the work, including exploratory calculations superseded by the final proof.
